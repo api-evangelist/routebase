@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-API lifecycle platform covering Design (visual OpenAPI editor), Mock (spec-driven mock servers), Test (suites, assertions, OWASP security scanning), Document (published docs portals), and Agents (MCP server), built around a single living OpenAPI spec.
+Routebase is an API lifecycle platform that keeps API documentation, mock servers and contract tests in sync with one living OpenAPI specification, so teams design, mock, test (including OWASP API Top 10 scanning), document and monitor their APIs from a single source. Its public REST API covers specs and push proposals, CI test runs, docs-as-code, SCIM provisioning and security scans, and a remote MCP server gives CI pipelines and AI agents the same access under the same permissions. The provider publishes its own APIs.json index at https://docs.routebase.dev/apis.yml.
 
 **Areas:** API lifecycle management · API Design · OpenAPI · API Documentation · API Testing · API Mocking · API Monitoring · API Security · MCP · AI Agents · Developer Tools · CI/CD
 
@@ -109,11 +109,59 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Routebase Agentic Access](https://apis.io/agentic-access/routebase/routebase-agentic-access/)
 
-#### Overlays (1)
+#### JSON Schema (25)
+
+The data models the API reads and writes.
+
+- [BranchPushProposalRequest](https://apis.io/schemas/routebase/routebase-branch-push-proposal-request/)
+- [CliRunRequest](https://apis.io/schemas/routebase/routebase-cli-run-request/)
+- [CliRunResponse](https://apis.io/schemas/routebase/routebase-cli-run-response/)
+- [CliRunStatus](https://apis.io/schemas/routebase/routebase-cli-run-status/)
+- [CreateDocFolderRequest](https://apis.io/schemas/routebase/routebase-create-doc-folder-request/)
+- [CreateDocFolderResult](https://apis.io/schemas/routebase/routebase-create-doc-folder-result/)
+- [CreateDocPageRequest](https://apis.io/schemas/routebase/routebase-create-doc-page-request/)
+- [DocPageDetail](https://apis.io/schemas/routebase/routebase-doc-page-detail/)
+- [Environment](https://apis.io/schemas/routebase/routebase-environment/)
+- [ExecuteTestSuiteRequest](https://apis.io/schemas/routebase/routebase-execute-test-suite-request/)
+- [PreviewSpecDraftPushRequest](https://apis.io/schemas/routebase/routebase-preview-spec-draft-push-request/)
+- [PromotionResult](https://apis.io/schemas/routebase/routebase-promotion-result/)
+- [PushSpecDraftRequest](https://apis.io/schemas/routebase/routebase-push-spec-draft-request/)
+- [ReorderTreeItemsRequest](https://apis.io/schemas/routebase/routebase-reorder-tree-items-request/)
+- [ScanRun](https://apis.io/schemas/routebase/routebase-scan-run/)
+- [ScimGroupListResponse](https://apis.io/schemas/routebase/routebase-scim-group-list-response/)
+- [ScimGroupResource](https://apis.io/schemas/routebase/routebase-scim-group-resource/)
+- [ScimPatchRequest](https://apis.io/schemas/routebase/routebase-scim-patch-request/)
+- [ScimUserListResponse](https://apis.io/schemas/routebase/routebase-scim-user-list-response/)
+- [ScimUserResource](https://apis.io/schemas/routebase/routebase-scim-user-resource/)
+- [SecurityFindingList](https://apis.io/schemas/routebase/routebase-security-finding-list/)
+- [SpecDraftPushProposal](https://apis.io/schemas/routebase/routebase-spec-draft-push-proposal/)
+- [SpecDraftPushResult](https://apis.io/schemas/routebase/routebase-spec-draft-push-result/)
+- [TestSuiteExecutionResult](https://apis.io/schemas/routebase/routebase-test-suite-execution-result/)
+- [UpdateDocPageRequest](https://apis.io/schemas/routebase/routebase-update-doc-page-request/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Routebase Context](https://apis.io/jsonld/routebase/routebase-context/)
+
+#### Overlays (7)
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
+- [Routebase Api Specs Api Phrasing Overlay](https://apis.io/overlays/routebase/routebase-api-specs-api-phrasing-overlay/)
+- [Routebase Ci Test Runs Api Phrasing Overlay](https://apis.io/overlays/routebase/routebase-ci-test-runs-api-phrasing-overlay/)
+- [Routebase Docs As Code Api Phrasing Overlay](https://apis.io/overlays/routebase/routebase-docs-as-code-api-phrasing-overlay/)
+- [Routebase Public Api Mcp Crosswalk Overlay](https://apis.io/overlays/routebase/routebase-public-api-mcp-crosswalk-overlay/)
 - [Routebase Public Api Overlay](https://apis.io/overlays/routebase/routebase-public-api-overlay/)
+- [Routebase Scim Api Phrasing Overlay](https://apis.io/overlays/routebase/routebase-scim-api-phrasing-overlay/)
+- [Routebase Security Api Phrasing Overlay](https://apis.io/overlays/routebase/routebase-security-api-phrasing-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Routebase API Rules](https://apis.io/rules/routebase/routebase-rules/)
 
 #### Security (3)
 
@@ -129,11 +177,12 @@ The permissions the API asks for.
 
 - [Routebase Scopes](https://apis.io/scopes/routebase/routebase-scopes/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
 - [Routebase Plans Pricing](https://apis.io/plans/routebase/routebase-plans-pricing/)
+- [Routebase Price Estimates](https://apis.io/plans/routebase/routebase-price-estimates/)
 
 #### Rate limits (1)
 
@@ -141,33 +190,44 @@ Published request limits.
 
 - [Routebase Rate Limits](https://apis.io/rate-limits/routebase/routebase-rate-limits/)
 
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Routebase Finops](https://apis.io/finops/routebase/routebase-finops/)
+
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://routebase.dev)
+- [Documentation](https://docs.routebase.dev/getting-started/)
 - [Getting started](https://docs.routebase.dev/getting-started/)
+- [API reference](https://docs.routebase.dev/api/routebase-public-api/)
 - [Pricing](https://routebase.dev/pricing/)
 - [Sign up](https://app.routebase.dev/)
 - [Support](https://routebase.dev/support/)
+- [Changelog](https://docs.routebase.dev/release-notes/)
 - [Blog](https://routebase.dev/blog/)
+- [Security](https://routebase.dev/.well-known/security.txt)
 - [Terms of service](https://routebase.dev/terms/)
 - [Privacy policy](https://routebase.dev/privacy/)
+- [GitHub](https://github.com/routebase-dev)
 
 ## API Evangelist rating
 
-**Kin Score 64.3** — strong · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 78.7** — exemplar · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 75.0 |
-| Contract quality | 58.2 |
-| Contract governance | 4.5 |
-| Operational transparency | 55.3 |
-| Developer ergonomics | 80.4 |
-| Access clarity | 63.2 |
+| Discoverability | 91.7 |
+| Contract quality | 84.6 |
+| Contract governance | 22.0 |
+| Operational transparency | 71.4 |
+| Developer ergonomics | 85.1 |
+| Access clarity | 68.1 |
 
-**Agent readiness 52.8** — agent-ready (gated down from agent-native)
+**Agent readiness 63.8** — agent-native
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -176,11 +236,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Reversibility Documented | — |
 | MCP Server | documented (partial credit) |
 | Auth Clarity | served (partial credit) |
-| Idempotency | — |
+| Idempotency | verified |
 | Error Semantics | verified |
-| OpenAPI Examples | — |
+| OpenAPI Examples | verified |
 | Rate Limit Signal | verified |
-| Event Surface Described | yes |
+| Event Surface Described | verified |
 | Agent Skills | derived (partial credit) |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -191,7 +251,12 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Dynamic Client Registration | yes |
 | Agentic Commerce | — |
 | Pagination Ratio | partial |
-| Operation Distinctiveness | mostly (partial credit) |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | served (partial credit) |
 
 **Regulatory alignment 40.2** — Horizontal (data, software, accessibility, platform)
 
